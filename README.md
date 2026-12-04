@@ -1,4 +1,4 @@
-Andrea Thuo is a dynamic innovator, leader, and multidisciplinary professional based in Taveta, Kenya. Currently serving as Production Manager at Chechee Water Ltd, Andrea combines operational expertise with a passion for technology, education, and community empowerment.
+Andrea Thuo a Software Engineer  and a  dynamic innovator, leader, and multidisciplinary professional based in Taveta, Kenya. Currently doing research in technology, education, and community empowerment.
 
 As a Group Leader and Supervisor, Andrea has guided diverse teams in ICT, research, and production projects, fostering collaboration, accountability, and growth. His leadership style emphasizes mentorship and structured training, ensuring individuals and groups achieve their goals while building resilience and confidence.
 
