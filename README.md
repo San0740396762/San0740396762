@@ -1,14 +1,3 @@
-Andrea Thuo a Software Engineer  and a  dynamic innovator, leader, and multidisciplinary professional based in Taveta, Kenya. Currently doing research in technology, education, and community empowerment.
-
-As a Group Leader and Supervisor, Andrea has guided diverse teams in ICT, research, and production projects, fostering collaboration, accountability, and growth. His leadership style emphasizes mentorship and structured training, ensuring individuals and groups achieve their goals while building resilience and confidence.
-
-Andrea is the creator of CID – Community Intelligent Doctor, an offline mobile-friendly health support tool designed to improve rural healthcare access. He also supervises AgriGuardian, a system that helps farmers monitor crop conditions and detect early signs of pests and diseases, strengthening food security in underserved communities.
-
-With strong expertise in web development (HTML, CSS, JavaScript, PHP, SQL) and advanced knowledge in AI, machine learning, deep learning, NLP, and data mining, Andrea bridges technical innovation with practical solutions. His skills extend to network configuration, web administration, and ICT security, making him versatile across multiple domains.
-
-Beyond technology, Andrea is an ICT Trainer, Research Supervisor, Author, Comedian, Actor, and Modern Artist, reflecting his creative and human-centered approach. His mission is clear: to empower communities through technology, mentorship, and purpose-driven work.
-
-Would you like me to also condense this into a short LinkedIn headline (about 10–12 words) that captures your essence at a glance?
 
 Andrea Thuo,
 
